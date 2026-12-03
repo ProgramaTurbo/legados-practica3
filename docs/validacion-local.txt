@@ -1,0 +1,39 @@
+VALIDACIÓN LOCAL - ENTORNO DE PREPARACIÓN
+
+test_busy (test_http.HttpTests.test_busy) ... ok
+test_health (test_http.HttpTests.test_health) ... ok
+test_invalid_queries (test_http.HttpTests.test_invalid_queries) ... ok
+test_invoke (test_http.HttpTests.test_invoke) ... ok
+test_missing_engine (test_http.HttpTests.test_missing_engine) ... ok
+test_static (test_http.HttpTests.test_static) ... ok
+test_bad_screen (test_wrapper.Tests.test_bad_screen) ... ok
+test_count (test_wrapper.Tests.test_count) ... ok
+test_duplicate (test_wrapper.Tests.test_duplicate) ... ok
+test_exact_tape_tokens (test_wrapper.Tests.test_exact_tape_tokens) ... ok
+test_full_fixture_listing (test_wrapper.Tests.test_full_fixture_listing) ... ok
+test_no_matches (test_wrapper.Tests.test_no_matches) ... ok
+test_reference_count (test_wrapper.Tests.test_reference_count) ... ok
+test_wrapper_count (test_wrapper.Tests.test_wrapper_count) ... ok
+test_wrapper_name (test_wrapper.Tests.test_wrapper_name) ... ok
+test_wrapper_tape (test_wrapper.Tests.test_wrapper_tape) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.045s
+
+OK
+
+INTEGRIDAD DEL MATERIAL
+legacy/DATABASE.BAS: OK
+legacy/DATOS.DAT: OK
+legacy/GWBASIC.EXE: OK
+legacy/GWBASIC.PIF: OK
+legacy/INFORM.DAT: OK
+legacy/gwbasic.bat: OK
+
+Comprobación de sintaxis JavaScript: OK
+
+Los seis archivos coinciden también con tamaño y CRC32 del RAR.
+Prueba Chromium con respuestas simuladas: contador, nombre, cinta, resultado vacío, monitor, ancho móvil (390 px), sin errores JS: OK.
+HTTP real: /api/health -> 200, /api/status -> 502 por falta de PC-BASIC; sin datos de sustitución.
+No se ha podido instalar PC-BASIC ni DOSBox/Docker en el entorno de preparación (DNS de los repositorios no disponible).
+Prueba de integración real pendiente; ejecutar scripts/smoke.py en la MV.

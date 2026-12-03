@@ -1,0 +1,8 @@
+# Only if Caddy is already installed on this VM, and DNS reaches it.
+legados.alejandrolozano.es {
+    reverse_proxy 127.0.0.1:8083 {
+        transport http {
+            response_header_timeout 110s
+        }
+    }
+}
